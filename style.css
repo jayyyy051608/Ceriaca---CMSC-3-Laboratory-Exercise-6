@@ -1,0 +1,46 @@
+/* --- EXTERNAL CSS METHOD --- */
+
+/* 1. Element Selector 1: Targets all body text */
+body {
+    font-family: Arial, sans-serif;
+    color: #003366;
+    background-color: #fff8dc;
+    margin: 20px;
+    padding: 20px;
+}
+
+/* 2. Element Selector 2: Targets all paragraph elements */
+p {
+    font-size: 18px;
+}
+
+/* 3. Group Selector: Styles main headers uniformly */
+h1, h2 {
+    text-align: center;
+    color: darkblue;
+}
+
+/* 4. Class Selector: Highlights key technical terms */
+.highlight-skill {
+    background-color: lightyellow;
+    font-weight: bold;
+}
+
+/* 5. ID Selector: Customizes the main profile title block */
+#profile-main-title {
+    border: 2px solid gray;
+    border-radius: 10px;
+    padding: 15px;
+    background-color: #ffffff;
+}
+
+/* 6. Descendant Selector: Targets paragraphs inside the links section */
+#links-section p {
+    text-align: center;
+}
+
+/* 7. Pseudo-class Selector: Adds interactive hover feedback to links */
+a:hover {
+    color: red;
+    text-decoration: underline;
+}

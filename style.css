@@ -1,37 +1,113 @@
 /* --- EXTERNAL CSS METHOD --- */
 
-/* 1. Element Selector 1: Targets all body text */
+/* Import the robotic/tech Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap');
+
+/* 1. Element Selector 1: Targets all body text & sets the tech background */
 body {
-    font-family: Arial, sans-serif;
-    color: #003366;
-    background-color: #fff8dc;
+    font-family: 'Orbitron', Arial, sans-serif;
+    color: #e0f0ff;
+    
+    /* Dark blue tech gradient background with a subtle dot grid pattern */
+    background-color: #0b192c;
+    background-image: 
+        radial-gradient(circle, rgba(30, 90, 160, 0.25) 1px, transparent 1px),
+        linear-gradient(to bottom, #0f2537, #060e18);
+    background-size: 24px 24px, 100% 100%;
+    
     margin: 20px;
     padding: 20px;
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 /* 2. Element Selector 2: Targets all paragraph elements */
 p {
-    font-size: 18px;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #b0d4f1;
 }
 
 /* 3. Group Selector: Styles main headers uniformly */
-h1, h2 {
+h2 {
     text-align: center;
-    color: darkblue;
+    color: #61b5ff;
+    font-weight: 900;
+    letter-spacing: 1px;
+    text-shadow: 0 0 10px rgba(97, 181, 255, 0.4);
+}
+
+h1 {
+    font-size: 32px;
+    font-weight: 900;
+    color: #61b5ff;
+    margin: 0;
+    text-align: center;
+    text-shadow: 0 0 12px rgba(97, 181, 255, 0.5);
+    letter-spacing: 1px;
+    white-space: nowrap;
 }
 
 /* 4. Class Selector: Highlights key technical terms */
 .highlight-skill {
-    background-color: lightyellow;
+    background-color: rgba(97, 181, 255, 0.2);
+    color: #ffffff;
     font-weight: bold;
+    padding: 2px 6px;
+    border-radius: 4px;
+    border: 1px solid rgba(97, 181, 255, 0.4);
+}
+
+/* Custom class for the line with justified text and regular styling */
+.cs-vibe {
+    color: #b0d4f1;
+    font-size: 16px;
+    text-align: justify;
+    margin: 16px 0;
 }
 
 /* 5. ID Selector: Customizes the main profile title block */
 #profile-main-title {
-    border: 2px solid gray;
+    border: 2px solid #1e4976;
+    border-radius: 12px;
+    padding: 25px;
+    background-color: rgba(13, 31, 51, 0.85);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    margin-bottom: 20px;
+}
+
+/* Header layout container for side-by-side picture and text */
+.header-container {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+/* Profile Picture Styling on the Left */
+.profile-avatar {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #61b5ff;
+    box-shadow: 0 0 12px rgba(97, 181, 255, 0.4);
+    flex-shrink: 0;
+}
+
+.header-text {
+    flex-grow: 1;
+    text-align: center;
+}
+
+/* Main profile container background card (the big rectangle box) */
+main.content-wrapper, section {
+    background-color: rgba(13, 31, 51, 0.75);
+    border: 1px solid rgba(30, 73, 118, 0.6);
     border-radius: 10px;
-    padding: 15px;
-    background-color: #ffffff;
+    padding: 20px;
+    margin-top: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
 }
 
 /* 6. Descendant Selector: Targets paragraphs inside the links section */
@@ -39,8 +115,59 @@ h1, h2 {
     text-align: center;
 }
 
-/* 7. Pseudo-class Selector: Adds interactive hover feedback to links */
+/* Social links uniform button grid container layout */
+.social-links-grid {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+/* --- LAB #7 PSEUDO-CLASSES, PSEUDO-ELEMENTS & ATTRIBUTE SELECTORS --- */
+
+/* Link Pseudo-classes */
+a:link {
+    color: #4da6ff;
+}
+
+a:visited {
+    color: #b180ff;
+}
+
 a:hover {
-    color: red;
+    color: #ff4d4d;
     text-decoration: underline;
+    text-shadow: 0 0 8px rgba(255, 77, 77, 0.5);
+}
+
+a:active {
+    color: #ffa64d;
+}
+
+/* Attribute Selector applied uniformly to all social grid links */
+.social-links-grid a, a[href^="https"] {
+    background-color: rgba(30, 73, 118, 0.4);
+    color: #e0f0ff;
+    padding: 8px 14px;
+    border-radius: 6px;
+    border: 1px solid rgba(77, 166, 255, 0.3);
+    text-decoration: none;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.social-links-grid a:hover {
+    background-color: rgba(97, 181, 255, 0.3);
+    border-color: #61b5ff;
+    color: #ffffff;
+}
+
+::selection {
+    background-color: #61b5ff;
+    color: #060e18;
+}
+
+footer {
+    color: #79a3c5;
 }

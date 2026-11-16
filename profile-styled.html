@@ -19,30 +19,49 @@
 </head>
 <body>
 
-    <!-- ID Selector Applied Here -->
+    <!-- Header box sitting outside and above the main rectangle -->
     <header id="profile-main-title">
-        <h1>Prince Jay Ceriaca</h1>
-        <!-- INLINE CSS METHOD -->
-        <p style="text-align: center; font-style: italic;">Welcome to my personal profile page!</p>
+        <div class="header-container">
+            <!-- Profile picture on the left -->
+            <img src="profile.jpg" alt="Prince Jay Ceriaca" class="profile-avatar">
+            
+            <div class="header-text">
+                <p style="text-align: center; font-weight: bold; margin-bottom: 5px; color: #a1d4ff;">Welcome to my personal profile page!</p>
+                <h1>Prince Jay Ceriaca</h1>
+            </div>
+        </div>
     </header>
 
-    <section>
-        <h2>About me</h2>
-        <p>Hi! I am an undergraduate student pursuing <strong>Bachelor of Science in Computer Science</strong> at the University of the Philippines - Mindanao.</p>
-        <p>I am passionate about how things works and i love watching documentary about kidnapping.</p>
-        <p>My core interest lie in <em>prototyping</em>, as well as computing architecture and computing history. <br> In my free time i love creating web app then if i get tired of it i will not finish it, because its the thought that count</p>
-        
-        <!-- Class Selector Applied Here -->
-        <p>Right now, I am focused on mastering <mark class="highlight-skill">font-end web development</mark> and complex data structure to write cleaner, faster code.</p>
-        
-        <p><b>Fun fact:</b> In high school, I designed and built a solar-powered air purifier for a robotics projects because i don't have choice =)</p>
-    </section>
+    <!-- Main content container (the big rectangle box) -->
+    <main class="content-wrapper">
+        <section>
+            <h2>About me</h2>
+            <p>Hi! I am an undergraduate student pursuing Bachelor of Science in Computer Science at the University of the Philippines - Mindanao.</p>
+            <p>I am passionate about how things works and i love watching documentary about kidnapping.</p>
+            <p>My core interest lie in <em>prototyping</em>, as well as computing architecture and computing history. <br> In my free time i love creating web app then if i get tired of it i will not finish it, because its the thought that count</p>
+            
+            <p class="cs-vibe">its your guy na nagmahal, nasaktan, nagshot</p>
+            
+            <!-- Class Selector Applied Here -->
+            <p>Right now, I am focused on mastering <mark class="highlight-skill">font-end web development</mark> and complex data structure to write cleaner, faster code.</p>
+            
+            <p>Fun fact: In high school, I designed and built a solar-powered air purifier for a robotics projects because i don't have choice =)</p>
+        </section>
 
-    <!-- Descendant Selector Container Target -->
-    <section id="links-section">
-        <h2>Relevant Links</h2>
-        <p>Learn more about my life <a href="https://facebook.com" target="_blank">About me</a></p>
-    </section>
+        <!-- Relevant Links Section with Uniform Social Grid -->
+        <section id="links-section">
+            <h2>Relevant Links</h2>
+            <p>Learn more about my life</p>
+            
+            <div class="social-links-grid">
+                <a href="https://facebook.com" target="_blank">Facebook</a>
+                <a href="https://github.com/jayyyy051608" target="_blank">GitHub</a>
+                <a href="https://www.linkedin.com/in/prince-jay-ceriaca-a7a846433/" target="_blank">LinkedIn</a>
+                <a href="https://www.instagram.com/hy_e_onjo/" target="_blank">Instagram</a>
+                <a href="https://www.tiktok.com/@j.a_y16" target="_blank">TikTok</a>
+            </div>
+        </section>
+    </main>
 
     <footer>
         <p>&copy; 2026 Prince Jay Ceriaca. All rights reserved.</p>
